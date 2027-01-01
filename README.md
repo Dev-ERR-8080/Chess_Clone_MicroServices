@@ -2,7 +2,7 @@
 
 A real-time, distributed chess backend built with Java and Spring Boot. Players register or sign in with Google, join a rating-based queue and play timed matches with server-side move handling over WebSockets.
 
-> **Status:** in active development.
+> **Status:** completed V1.0 development.
 
 ## Architecture
 
